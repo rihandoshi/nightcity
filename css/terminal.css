@@ -1,0 +1,148 @@
+.terminal {
+    position: relative;
+    overflow: hidden;
+}
+
+.terminal-shell {
+    background: rgba(5, 5, 5, 0.92);
+    border: 1px solid rgba(0, 255, 149, 0.4);
+    box-shadow: 0 0 25px rgba(0, 255, 149, 0.15);
+    padding: 1.5rem;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.terminal-header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-heading);
+    letter-spacing: 0.25rem;
+    text-transform: uppercase;
+    color: var(--lime);
+    font-size: 0.75rem;
+}
+
+.terminal-status {
+    color: rgba(0, 255, 149, 0.6);
+    font-family: var(--font-terminal);
+    letter-spacing: 0.15rem;
+}
+
+.terminal-output {
+    flex: 1;
+    font-family: var(--font-terminal);
+    font-size: 1.05rem;
+    color: var(--lime);
+    overflow-y: auto;
+    display: grid;
+    gap: 0.4rem;
+}
+
+.terminal-output span {
+    display: block;
+    opacity: 0.9;
+}
+
+.terminal-output .error {
+    color: var(--magenta);
+}
+
+.terminal-output .system {
+    color: var(--cyan);
+}
+
+.terminal-output .user {
+    color: var(--amber);
+}
+
+.terminal-input {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--font-terminal);
+    color: var(--lime);
+}
+
+.terminal-prompt {
+    letter-spacing: 0.15rem;
+    color: var(--amber);
+}
+
+.terminal-input input {
+    flex: 1;
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(0, 255, 149, 0.35);
+    color: var(--lime);
+    font-family: inherit;
+    font-size: 1.05rem;
+    padding: 0.45rem 0.75rem;
+}
+
+.terminal-input input:focus {
+    outline: none;
+    border-color: var(--cyan);
+    box-shadow: 0 0 12px rgba(0, 255, 255, 0.2);
+}
+
+.terminal-line {
+    animation: terminal-fade 6s ease-in-out infinite;
+}
+
+.terminal-line:nth-child(2) {
+    animation-delay: 1.2s;
+}
+
+.terminal-line:nth-child(3) {
+    animation-delay: 2.4s;
+}
+
+.terminal-line:nth-child(4) {
+    animation-delay: 3.6s;
+}
+
+@keyframes terminal-fade {
+    0% { opacity: 0.3; }
+    10% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { opacity: 0.3; }
+}
+
+.terminal-body pre {
+    position: relative;
+}
+
+.terminal-body pre::after {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 1.2rem;
+    background: var(--lime);
+    animation: cursor 0.8s steps(1) infinite;
+    bottom: 0.5rem;
+    margin-left: 0.5rem;
+}
+
+@keyframes cursor {
+    0%, 100% { opacity: 0; }
+    50% { opacity: 1; }
+}
+
+.malfunction {
+    position: relative;
+}
+
+.malfunction:hover {
+    animation: shake 0.6s linear;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translate3d(0, 0, 0); }
+    20% { transform: translate3d(-2px, 1px, 0); }
+    40% { transform: translate3d(2px, -1px, 0); }
+    60% { transform: translate3d(-1px, -2px, 0); }
+    80% { transform: translate3d(1px, 2px, 0); }
+}
+

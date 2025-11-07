@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Night City Access Terminal — Clearance Required</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/glitch.css">
+    <link rel="stylesheet" href="css/terminal.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="noise"></div>
+
+    <header class="top-bar">
+        <div class="logo-panel">
+            <span class="logo-glyph">NC://</span>
+            <div class="logo-text">
+                <span>Night City</span>
+                <small>The Grid Authority</small>
+            </div>
+        </div>
+        <div class="status-feed">
+            <span class="status">Access Level: <strong>Tourist</strong></span>
+            <span class="status">Firewall Integrity: <strong>High</strong></span>
+            <span class="status timestamp-desync" aria-live="polite">TRACE ID: ###-███</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="districts.html">Districts</a>
+            <a href="culture.html">Culture</a>
+            <a href="safety.html">Safety</a>
+            <a href="access.html" class="active">Access</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <section class="panel panel-highlight">
+            <header class="panel-header">
+                <h2>Visitor Access Terminal</h2>
+                <p>For feedback submissions and itinerary recalibration. Unauthorized commands will be logged.</p>
+            </header>
+            <div class="page-intro">
+                <p>Type <code>help</code> to view permitted commands. All activity is monitored by The Grid. The system will terminate sessions that attempt to pierce restricted layers.</p>
+                <p>Execute <code>truth protocol</code> to expose the Grid’s intent; choose your pill to determine your allegiance.</p>
+                <p>Command <code>map reveal</code> compiles the full city topology—heed the warnings before tracing hidden nodes.</p>
+            </div>
+        </section>
+
+        <section class="panel slang">
+            <div class="terminal-shell" role="application" aria-live="polite">
+                <div class="terminal-header-bar">
+                    <span>NC://TERMINAL</span>
+                    <span class="terminal-status">SECURE CHANNEL</span>
+                </div>
+                <div class="terminal-output" id="terminal-output">
+                    <span class="system">Initializing secure tourist console…</span>
+                    <span class="system">Type <strong>help</strong> to view authorized commands.</span>
+                </div>
+                <div class="terminal-input">
+                    <span class="terminal-prompt">guest@nightcity:~$</span>
+                    <form id="terminal-form" autocomplete="off">
+                        <label for="terminal-command" class="sr-only">Command</label>
+                        <input id="terminal-command" name="command" type="text" spellcheck="false" autofocus>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel footer">
+            <div class="footer-bar">
+                <span class="metric">Grid Signal: <strong>97%</strong></span>
+                <span class="metric">Firewall Alerts: <strong>0</strong></span>
+                <span class="metric">Population Sync: <strong>88%</strong></span>
+                <span class="metric">Ghost Circuit Intrusion: <strong>NONE</strong></span>
+            </div>
+            <p class="footer-note">Night City Systems Interface © 2077. Sessions recorded for quality control.</p>
+        </section>
+    </main>
+
+    <noscript>The terminal requires minimal script execution. Enable it to proceed.</noscript>
+
+    <script src="js/terminal.js" defer></script>
+    <!-- Transmission 73K: Commands remember what tourists forget. -->
+</body>
+</html>
+

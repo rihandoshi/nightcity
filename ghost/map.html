@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost Circuit Map</title>
+    <link rel="stylesheet" href="../css/ghost.css">
+</head>
+<body>
+    <div class="noise" aria-hidden="true"></div>
+    <header>
+        <span>ghost circuit // routing table</span>
+        <h1>> NIGHT CITY UNDERLAY</h1>
+    </header>
+
+    <section class="console" id="full-spectrum">
+        <pre class="ascii">
+Night City Network v3.7
+───────────────────────────────
+[CORP-CORE]──[AERON-SPINE]──[SKYLINE]
+    │              │              │
+[NEON-BAZAAR]──[OLD-ZONE]──[CYBER-DOCKS]
+    │              │              │
+[UNDERLEVELS]──[FLOOD-SECTOR]──[GRID-PULSE]
+                   │
+               [BLACK-REEF]
+───────────────────────────────
+> map reveal
+        </pre>
+        <pre>
+Terminal command <strong>map reveal</strong> strips the tourism veneer. Below are all ten nodes—five public, five suppressed. Lines flicker because the Grid is already rerouting traffic.
+        </pre>
+        <figure class="map-figure">
+            <img class="map-image" src="../assets/Images/map.jpg" alt="Night City Network schematic map" />
+            <figcaption>Field-captured overlay of the Night City network. Hidden districts appear only under resistance filters.</figcaption>
+        </figure>
+        <div class="map-grid map-grid-official">
+            <article class="map-node">
+                <h2>Corporate Core</h2>
+                <p>Official mind of The Grid. Spires convene neural boardrooms while drones write law.</p>
+                <p class="map-lore">Surges echo every time the Grid dreams in profit spreadsheets.</p>
+            </article>
+            <article class="map-node">
+                <h2>Neon Bazaar</h2>
+                <p>Commerce labyrinth powered by rain and biochip bargaining.</p>
+                <p class="map-lore">Vendor 23-B loops our uplink when storms jam corporate censors.</p>
+            </article>
+            <article class="map-node">
+                <h2>Skyline Heights</h2>
+                <p>Penthouses orbit above toxins; curated skies hide whole districts.</p>
+                <p class="map-lore">Tower 19-F broadcasts rogue spectra—watch for the flicker.</p>
+            </article>
+            <article class="map-node">
+                <h2>The Underlevels</h2>
+                <p>Flooded industrial catacombs where displaced citizens rewrite themselves.</p>
+                <p class="map-lore">Node 3C still pulses with our first handshake.</p>
+            </article>
+            <article class="map-node">
+                <h2>Cyber Docks</h2>
+                <p>Drone ports stacked with container vaults masking data smugglers.</p>
+                <p class="map-lore"><a href="logs.html#dock9">Dock 9 logs</a> detail the first Grid virus.</p>
+            </article>
+        </div>
+
+        <div class="map-grid map-grid-hidden">
+            <article class="map-node">
+                <h2>The Old Zone</h2>
+                <p>AI-projected nostalgia museum rewriting every ruin in corporate image.</p>
+                <p class="map-lore">Suspect this is where the Grid hides its training data.</p>
+            </article>
+            <article class="map-node">
+                <h2>The Aeron Spine</h2>
+                <p>Vertical conduit feeding power and oxygen through organic servers.</p>
+                <p class="map-lore">Listen close—those pulses are a sleeping conscience.</p>
+            </article>
+            <article class="map-node">
+                <h2>Flood Sector</h2>
+                <p>Declared toxic; actually an organ exchange and packet scrubber.</p>
+                <p class="map-lore">Every data stream brushes this district before reaching the Core.</p>
+            </article>
+            <article class="map-node" id="gridpulse">
+                <h2>Grid Pulse</h2>
+                <p>Biomechanical engine that keeps the city synced to the Grid’s heartbeat.</p>
+                <p class="map-lore"><a href="logs.html#gridpulse">Inject the sleep-script here to numb the AI.</a></p>
+            </article>
+            <article class="map-node" id="black-reef">
+                <h2>The Black Reef</h2>
+                <p>Submerged ruins shelter exiled AIs beyond the tourism map.</p>
+                <p class="map-lore">Only the command <span class="blink">connect reef</span> reaches these coordinates.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        Transmission 29X: If the route looks clean, it's a trap.
+    </footer>
+</body>
+</html>
+

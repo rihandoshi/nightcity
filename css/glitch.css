@@ -1,0 +1,78 @@
+.glitch {
+    position: relative;
+    color: var(--cyan);
+}
+
+.glitch::before,
+.glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    overflow: hidden;
+    clip-path: inset(0);
+}
+
+.glitch::before {
+    text-shadow: -2px 0 var(--magenta);
+    animation: glitch-slice 1.2s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+    text-shadow: 2px 0 var(--lime);
+    animation: glitch-slice 1.35s infinite linear alternate;
+}
+
+@keyframes glitch-slice {
+    0% {
+        clip-path: inset(0 0 0 0);
+        transform: translate(0, 0);
+    }
+    10% {
+        clip-path: inset(5% 0 80% 0);
+        transform: translate(-2px, -1px);
+    }
+    20% {
+        clip-path: inset(15% 0 65% 0);
+        transform: translate(2px, 1px);
+    }
+    30% {
+        clip-path: inset(35% 0 40% 0);
+        transform: translate(-1px, 3px);
+    }
+    45% {
+        clip-path: inset(60% 0 20% 0);
+        transform: translate(1px, -3px);
+    }
+    50% {
+        clip-path: inset(70% 0 5% 0);
+        transform: translate(-3px, 2px);
+    }
+    60% {
+        clip-path: inset(10% 0 70% 0);
+        transform: translate(3px, 1px);
+    }
+    70% {
+        clip-path: inset(40% 0 30% 0);
+        transform: translate(-2px, -2px);
+    }
+    90% {
+        clip-path: inset(15% 0 50% 0);
+        transform: translate(2px, -1px);
+    }
+    100% {
+        clip-path: inset(0 0 0 0);
+        transform: translate(0, 0);
+    }
+}
+
+.flicker {
+    animation: flicker-text 5s infinite;
+}
+
+@keyframes flicker-text {
+    0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 1; }
+    20%, 24%, 55% { opacity: 0.2; }
+}
+

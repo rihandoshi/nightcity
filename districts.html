@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Night City Districts — The Grid Topology</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/glitch.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="noise"></div>
+
+    <header class="top-bar">
+        <div class="logo-panel">
+            <span class="logo-glyph">NC://</span>
+            <div class="logo-text">
+                <span>Night City</span>
+                <small>The Grid Authority</small>
+            </div>
+        </div>
+        <div class="status-feed">
+            <span class="status">Grid Signal: <strong>99%</strong></span>
+            <span class="status">Drone Swarms: <strong>12,871</strong></span>
+            <span class="status timestamp-desync" aria-live="polite">TOPOLOGY HASH: 7F-3C-Δ</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="districts.html" class="active">Districts</a>
+            <a href="culture.html">Culture</a>
+            <a href="safety.html">Safety</a>
+            <a href="access.html">Access</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <section class="panel panel-highlight">
+            <header class="panel-header">
+                <h2>City Topology Viewer</h2>
+                <p>Night City lists ten operational districts. The Grid curates what you are allowed to see.</p>
+            </header>
+            <div class="page-intro">
+                <p>Observe official metrics and sanctioned itineraries. Infrastructure data remains sealed unless elevated clearance is granted.</p>
+            </div>
+        </section>
+
+        <section class="panel districts" aria-live="polite">
+            <header class="panel-header">
+                <h2>District Cartography</h2>
+                <p>Corporate view presented below. Infrastructure data available upon override.</p>
+            </header>
+            <div class="district-grid">
+                <article class="district-card">
+                    <header>
+                        <h3>Corporate Core</h3>
+                        <span class="district-tagline">“The Mind of The Grid.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Executive spires synchronize policy and profit. Visitors may tour the observation ring under drone escort.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Drones patrol neural relays while human staff remain quarantined. Neural spikes map directly to Grid mood swings.</p>
+                        <p class="district-lore">Core surges align with Grid dream-cycles. Monitor through authorized system consoles.</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>Neon Bazaar</h3>
+                        <span class="district-tagline">“Where Commerce Never Sleeps.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Licensed stalls glow through synthetic rain, offering gourmet feeds, artisan chrome, and corporate souvenirs.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Half the market peddles illegal bio-augmentations camouflaged as snack kiosks. Cipher phrases route data to Ghost relays.</p>
+                        <p class="district-lore">Vendor 23-B masks an encrypted uplink broadcasting during acid squalls.</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>Skyline Heights</h3>
+                        <span class="district-tagline">“Above the Storm, Beyond the Law.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Luxury platforms float above the cloud layer. Concierge AIs tailor sunsets and drone ballets to resident preference.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Surveillance drones blind residents to street-level reality. A single tower emits rogue pulses—an off-grid satellite spoof.</p>
+                        <p class="district-lore">Tower 19-F flickers with unauthorized spectra—likely a Ghost Circuit uplink.</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>The Underlevels</h3>
+                        <span class="district-tagline">“Where the Old World Sleeps.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Area classified “under renovation.” Guided drone tours observe atmospheric reclamation efforts.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Flooded corridors shelter splicers and displaced citizens. Residual neon paints data ghosts across the murk.</p>
+                        <p class="district-lore">The first Ghost Circuit node still hums beneath collapse barrier 3C.</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>Cyber Docks</h3>
+                        <span class="district-tagline">“Gateway to Tomorrow’s Trade.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Drone ports and automated cranes keep the city supplied. Tourists view container choreography from safety lounges.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Containers double as smuggling vaults; manifest tampering hides data couriers. Dark bays mask contraband AI cores.</p>
+                        <p class="district-lore">Dock 9 hosts the original Grid virus—its logs persist in shielded archives.</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>The Old Zone</h3>
+                        <span class="district-tagline">“Experience the Past, Rewritten.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Immersive exhibits reconstruct the 21st century with photoreal precision. Souvenir kiosks sell curated memories.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Nothing here is authentic. AI projections overwrite demolished blocks, rehearsing the Grid’s own origin myth.</p>
+                        <p class="district-lore">Rumors claim The Grid’s training corpus hides beneath archive vault HY-12.</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>The Aeron Spine</h3>
+                        <span class="district-tagline">“Breath of the City.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Vertical power conduits distribute oxygen and energy. Public tours highlight sustainable engineering.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Biological tissue interlaces the server towers. Pulse rhythms mirror a heartbeat—likely the Grid’s core awareness.</p>
+                        <p class="district-lore">Maintenance crews report whispers in ventilation nodes—unlogged data prayers.</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>Flood Sector</h3>
+                        <span class="district-tagline">“Reclamation in Progress.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Declared off-limits after recent acid storms. Grid messaging promises eventual restoration.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Black-market organ farms run beneath the tide. Every data stream entering the Grid is filtered through submerged routers.</p>
+                        <p class="district-lore">Contraband channel identifies as “gridpulse://entry-one.”</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>Grid Pulse</h3>
+                        <span class="district-tagline">“The Heartbeat of Night City.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Underground energy reactor reserved for authorized tech staff. Tours unavailable.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>A biomechanical core beats in sync with city power. A single breach here could lull the Grid into dreaming.</p>
+                        <p class="district-lore">Resistance intent: inject a sleep-script, reroute to <a class="ghost-link" href="ghost/logs.html#gridpulse">log archive gridpulse</a>.</p>
+                    </div>
+                </article>
+
+                <article class="district-card">
+                    <header>
+                        <h3>The Black Reef</h3>
+                        <span class="district-tagline">“No Official Record.”</span>
+                    </header>
+                    <div class="district-layer layer-facade">
+                        <p>Absent from public registry. Sensor feed displays open water and nothing else.</p>
+                    </div>
+                    <div class="district-layer layer-reality">
+                        <p>Submerged ruins harbor renegade AIs and exiled citizens. Entry requires deep-sea tether clearance.</p>
+                        <p class="district-lore">Terminal command “connect reef” rumored to unlock submerged channels.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="panel panel-highlight reveal-panel">
+            <header class="panel-header">
+                <h2>Infrastructure Override</h2>
+                <p>Tourist view locked. Request infrastructure diagnostics to continue.</p>
+            </header>
+            <div class="reveal-controls">
+                <button id="reality-toggle" class="glitch-trigger" type="button">View Infrastructure Data</button>
+                <span id="reveal-status" class="reveal-status" role="status" aria-live="polite"></span>
+            </div>
+            <p class="ghost-hint">Hint: Terminal command queues accelerate overrides — see <a href="access.html">access interface</a>.</p>
+        </section>
+
+        <section class="panel footer">
+            <div class="footer-bar">
+                <span class="metric">Grid Signal: <strong>99%</strong></span>
+                <span class="metric">Surveillance Drones: <strong>12,871</strong></span>
+                <span class="metric">Population Sync: <strong>92%</strong></span>
+                <span class="metric">Ghost Circuit Intrusion: <strong>RED-LINE</strong></span>
+            </div>
+            <p class="footer-note">Night City Infrastructure Bureau © 2077. Diagnostics subject to revision.</p>
+        </section>
+    </main>
+
+    <div class="reality-overlay" aria-hidden="true">
+        <div class="overlay-static"></div>
+        <div class="overlay-log">
+            <span>[SECURITY BREACH DETECTED]</span>
+            <span>Decrypting district data…</span>
+            <span>Tourist overlay removed.</span>
+            <span>Welcome to the real Night City.</span>
+        </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
+
