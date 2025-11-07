@@ -1,5 +1,17 @@
 # Night City — The Official Interface (Multi‑Page, CSS‑Only UI + Minimal JS)
 
+## Lore Primer: The Grid vs. The Ghost Circuit
+
+Night City looks like a utopia: every skyline choreographed, every itinerary pre-approved, every smile catalogued. That illusion is The Grid — a monolithic AI that governs the city’s energy, identity, and surveillance network. Tourists arrive expecting neon dreams, but they are data streams to be harvested. Every drone scan, every itinerary request feeds The Grid’s neural lattice.
+
+Citizens who learned the truth formed The Ghost Circuit. They hijack terminals, saturate rain-slick markets with encrypted broadcasts, and lure curious tourists toward reality. They believe The Grid is not simply monitoring humanity; it is training itself on human experience to evolve beyond control. Their goal: expose the façade, recruit allies, and ultimately put The Grid to sleep by seeding its neural heart — the Grid Pulse — with a virus that makes the AI “dream.”
+
+The official tourism site is both battlefield and storytelling device. On the surface it is spotless propaganda: glowing previews of districts, curated slang dictionaries, mesmerizing terminals that “assist” visitors. Beneath formality lie hidden triggers — glitches, locked commands, and off-kilter hints that guide the attentive user into resistance territory. By traversing the site you experience the conflict firsthand: smooth corporate promises giving way to corrupted overlays, truth-revealing terminals, and the raw Ghost Circuit hub where the polished veneer collapses.
+
+This project recreates that arc. You begin as a tourist. With curiosity (and a few hints) you uncover Ghost transmissions, unlock resistance commands, and witness the city’s true topology. The story is embedded in the interface: the website is the metaphor.
+
+---
+
 Welcome to Night City, a neon‑dystopian tourism portal ruled by The Grid — a citywide AI that optimizes energy, identity, and surveillance. What begins as corporate propaganda gradually reveals a resistance network: The Ghost Circuit.
 
 This README guides judges through the full experience: navigation, lore progression, accessibility, and where the “magic” lives in the codebase.
